@@ -1,0 +1,225 @@
+<!-- wp:group {"metadata":{"name":"About","patternCategory":"about","remotePatternId":13391},"align":"full","className":"alignfull is-style-default","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained","justifyContent":"center"}} -->
+<div class="wp-block-group alignfull is-style-default" id="about-section" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|60"}}}} -->
+<div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"width":"50%","style":{"spacing":{"blockGap":"40px"}}} -->
+<div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"textAlign":"left","className":"","fontSize":"x-large"} -->
+<h2 class="wp-block-heading has-text-align-left has-x-large-font-size">医学部合格の近道</h2>
+<!-- /wp:heading -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"left"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"className":""} -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button">指導内容</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"50%"} -->
+<div class="wp-block-column" style="flex-basis:50%"><!-- wp:paragraph {"className":"","style":{"layout":{"selfStretch":"fixed","flexSize":"70%"}}} -->
+<p>現役医学部生が最適な学習プランを作成し、全国どこからでも質の高いオンライン指導を行います。中間マージンなしの低価格で、医学部合格を最短距離で目指しましょう。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"","style":{"layout":{"selfStretch":"fixed","flexSize":"70%"}}} -->
+<p>地域に左右されず、確かな指導とサポートを提供することで、あなたの夢を叶えるお手伝いをします。</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","align":"wide","className":"aspect-16/9"} -->
+<figure class="wp-block-image alignwide size-full aspect-16/9"><img src="https://kzmhrm8-lbcjw.wordpress.com/wp-content/uploads/2025/10/tutoring-5.jpeg" alt="Brain and heart models in a classroom - Model figures of human brains and hearts are placed on a desk and on bookshelves a..."/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"categories":["services"],"name":"Services Offered","patternName":"assembler/services-1","patternCategory":"services","remotePatternId":13399},"align":"full","className":"alignfull is-style-section-2","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull is-style-section-2" id="services-section" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"metadata":{"name":"Sections"},"align":"wide"} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"metadata":{"name":"Section"},"align":"wide"} -->
+<div class="wp-block-group alignwide"><!-- wp:columns {"metadata":{"name":"Items"},"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|30"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"style":{"layout":{"selfStretch":"fixed","flexSize":"100%"}}} -->
+<h2 class="wp-block-heading">サービス</h2>
+<!-- /wp:heading -->
+
+<!-- wp:spacer {"height":"var:preset|spacing|10","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
+<div style="margin-top:0;margin-bottom:0;height:var(--wp--preset--spacing--10)" aria-hidden="true" class="wp-block-spacer"></div>
+<!-- /wp:spacer --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"metadata":{"name":"Item"},"style":{"spacing":{"blockGap":"0"}}} -->
+<div class="wp-block-column"><!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:image {"id":45,"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none","className":"","style":{"color":{"duotone":"unset"}}} -->
+<figure class="wp-block-image size-large"><img src="https://kzmhrm8-lbcjw.wordpress.com/wp-content/uploads/2025/10/gemini_generated_image_w7ssj3w7ssj3w7ss.png?w=1024" alt="" class="wp-image-45" style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":4,"className":"is-service-description","fontSize":"large"} -->
+<h4 class="wp-block-heading is-service-description has-large-font-size"><strong>あなた専属の「難関医学部合格経験者」が、戦略から未来までを指導</strong></h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>在籍講師は100%、難関医学部合格実績を持つ精鋭です。受験に必要な学力指導はもちろん、最も重要な「いつ、何を、どう勉強するか」という戦略を徹底的に伝授。さらに、医学部のキャンパスライフ、学習の進め方といった「進学後の生の未来」を知ることで、受験へのモチベーションを最高レベルに維持できます。</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"metadata":{"name":"Item"},"style":{"spacing":{"blockGap":"0"}}} -->
+<div class="wp-block-column"><!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"large","linkDestination":"none","className":"","style":{"color":{"duotone":"unset"}}} -->
+<figure class="wp-block-image size-large"><img src="https://kzmhrm8-lbcjw.wordpress.com/wp-content/uploads/2025/10/tutoring-6.jpeg" alt="Office desk with laptop and books, glass wall in the background." style="aspect-ratio:4/3;object-fit:cover"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":4,"className":"is-service-description"} -->
+<h4 class="wp-block-heading is-service-description"><strong>妥協のない最高品質の授業を、手の届く価格で提供</strong></h4>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p><br><br>「高い学費を払えないと医学部には行けない」という現状を変えます。当塾は、運営の効率化と無駄な中間経費の削減を徹底することで、難関校合格者による質の高い個別指導を、大手には真似できない適正価格で実現しました。経済状況に左右されることなく、すべては生徒の学力向上と医学部合格のため。誰もが公平にトップレベルの教育を受けられる環境をお約束します。</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"center"}} -->
+<div class="wp-block-group alignfull"><!-- wp:heading {"align":"full"} -->
+<h2 class="wp-block-heading alignfull">料金プラン</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>当塾では、無駄な中間マージンを徹底的に排除することで、<br>難関医学部合格実績を持つトップレベルの講師による指導を、適正価格でご提供しています。</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:paragraph -->
+<p>1.月額指導料金（税込）<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><td><strong>プラン名</strong></td><td><strong>1ヶ月あたりの授業回数</strong></td><td><strong>1ヶ月あたりの総指導時間</strong></td><td><strong>月額料金（税込）</strong></td></tr></thead><tbody><tr><td><strong>月4回プラン</strong></td><td>4回</td><td>320分（80分×4回）</td><td><strong>45,000円</strong></td></tr><tr><td><strong>月8回プラン</strong></td><td>8回</td><td>640分（80分×8回）</td><td><strong>90,000円</strong></td></tr><tr><td><strong>月12回プラン</strong></td><td>12回</td><td>960分（80分×12回）</td><td><strong>135,000円</strong></td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>・1回あたりの授業時間： 80分</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・指導スタイル： オンライン個別指導</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※<strong>基本料金に加えて、学習計画・学習レポート作成費(5,000円(税込)/月)がかかります</strong><br><br><strong>【ご安心ください】</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>上記以外の**入会金、教材費、年間管理費、解約手数料などの追加料金は一切発生しません。**透明性の高いシンプルな料金体系で、安心して最高品質の指導を受けていただけます。</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"Contact","patternCategory":"contact","remotePatternId":13500},"align":"full","className":"is-style-default","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained","justifyContent":"center"}} -->
+<div class="wp-block-group alignfull is-style-default" id="contact-section" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"constrained","contentSize":"480px"}} -->
+<div class="wp-block-group"><!-- wp:group {"align":"wide","layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group alignwide"><!-- wp:heading {"textAlign":"center","align":"wide","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
+<h2 class="wp-block-heading alignwide has-text-align-center" style="margin-top:0;margin-bottom:0">お問い合わせ</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","className":"is-contact-description"} -->
+<p class="has-text-align-center is-contact-description">お気軽にご相談・お申し込みください。丁寧にサポートいたします。</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:jetpack/contact-form {"subject":"お問い合わせフォームの送信","confirmationType":"text","jetpackCRM":true,"salesforceData":{"organizationId":"","sendToSalesforce":false},"mailpoet":{"listId":null,"listName":null,"enabledForForm":false},"className":"is-style-default"} -->
+<div class="wp-block-jetpack-contact-form is-style-default"><!-- wp:jetpack/field-name {"id":""} -->
+<div><!-- wp:jetpack/label {"label":"Name","requiredText":"(required)"} /-->
+
+<!-- wp:jetpack/input {"style":{"border":{"radius":"5px","style":"solid"}}} /--></div>
+<!-- /wp:jetpack/field-name -->
+
+<!-- wp:jetpack/field-email {"id":"","required":true} -->
+<div><!-- wp:jetpack/label {"label":"Email","requiredText":"(required)"} /-->
+
+<!-- wp:jetpack/input {"style":{"border":{"radius":"5px","style":"solid"}}} /--></div>
+<!-- /wp:jetpack/field-email -->
+
+<!-- wp:jetpack/field-textarea {"id":""} -->
+<div><!-- wp:jetpack/label {"label":"Message","requiredText":"(required)"} /-->
+
+<!-- wp:jetpack/input {"type":"textarea","style":{"border":{"radius":"5px","style":"solid"}}} /--></div>
+<!-- /wp:jetpack/field-textarea -->
+
+<!-- wp:jetpack/button {"element":"button","text":"送信","width":"","align":"left","lock":{"remove":true}} /--></div>
+<!-- /wp:jetpack/contact-form --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"Page Title","patternCategory":"page-title","remotePatternId":17220},"align":"full","className":"alignfull is-style-default","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40"}}},"layout":{"type":"constrained","justifyContent":"center"}} -->
+<div class="wp-block-group alignfull is-style-default" id="page-title-section" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|40"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column {"verticalAlignment":"center","layout":{"type":"constrained","contentSize":"460px","justifyContent":"left"}} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size">合格者の声と実績</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"fontSize":"medium"} -->
+<p class="has-medium-font-size">多くの生徒が私たちの指導で医学部合格を果たしています。実績豊富なプロ講師による丁寧なサポートが自慢です。</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"bottom"} -->
+<div class="wp-block-column is-vertically-aligned-bottom"><!-- wp:image {"lightbox":{"enabled":false},"aspectRatio":"1","scale":"cover","sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="https://kzmhrm8-lbcjw.wordpress.com/wp-content/uploads/2025/10/tutoring-4-1.jpeg" alt="Minna no Makai GerritT001 no uegai This image depicts a typical work-from-home or office setting, with a laptop and a note..." style="aspect-ratio:1;object-fit:cover" /></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"categories":["services"],"name":"Testimonials","patternName":"assembler/services-5","patternCategory":"testimonials","remotePatternId":15050},"align":"full","className":"alignfull is-style-section-2","style":{"spacing":{"margin":{"top":"0","bottom":"0"},"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained","justifyContent":"center"}} -->
+<div class="wp-block-group alignfull is-style-section-2" id="testimonials-section" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"align":"wide","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignwide"><!-- wp:heading {"textAlign":"left","align":"full"} -->
+<h2 class="wp-block-heading alignfull has-text-align-left">合格体験記</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"Sections"},"align":"wide"} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"metadata":{"name":"Section"}} -->
+<div class="wp-block-group"><!-- wp:columns {"metadata":{"name":"Items"},"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|30"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column {"metadata":{"name":"Item"}} -->
+<div class="wp-block-column"><!-- wp:heading {"level":3,"className":"is-service-name"} -->
+<h3 class="wp-block-heading is-service-name">E判定から逆転！現役医大生の戦略で掴んだ合格</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"metadata":{"name":"Review"},"className":"is-testimonial-review"} -->
+<p class="is-testimonial-review">ただ問題を解くのではなく、「医学部合格に最低限必要な知識のライン」と「合格点を取るための時間配分」を徹底的に指導してくれました。特に、苦手だった物理も、先生から教わった「過去問の傾向分析と解法パターン化」のおかげで、入試本番では得点源に変わりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"metadata":{"name":"Rating"},"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"flex","orientation":"vertical","flexWrap":"nowrap"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"metadata":{"name":"Name"},"className":"is-testimonial-name ai-ignore"} -->
+<p class="is-testimonial-name ai-ignore"></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"metadata":{"name":"Item"}} -->
+<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">弱点だった英語を克服！オンライン指導で乗り切った医学部への道</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>毎週の授業後、先生が作ってくれた「今日の復習ポイントと次週までの課題」レポートが、自分のペースメーカーになりました。また、先生ご自身の受験期のメンタル管理法**や、大学での講義の様子を聞くことで、「絶対ここに受かるんだ」という気持ちが強くなりました。</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"metadata":{"name":"Item"}} -->
+<div class="wp-block-column"><!-- wp:heading {"level":3,"className":"is-service-name"} -->
+<h3 class="wp-block-heading is-service-name">合格後の「ヴィジョン」が見えた！医学部現役合格</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"is-testimonial-review"} -->
+<p class="is-testimonial-review">ただ問題を解くだけでなく、いつも授業の最後に大学の部活や実習の話、卒業後のキャリアパスを少し話してくれました。それが、辛い受験期を乗り切るための最高のエネルギー源になりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-testimonial-name ai-ignore"} -->
+<p class="is-testimonial-name ai-ignore"></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
